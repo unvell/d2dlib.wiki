@@ -15,6 +15,8 @@ Open `d2dlib.sln` from the `src` folder with Visual Studio 2019 or later, choose
 
 You can also add `d2dlib32.dll` as a project file, and set it's property `Copy to output folder` to `Copy if newer`.
 
+#### Platform associated native binary
+
 For different build configuration and platform target, the `d2dlib32.dll` is named as following:
 
 | Build configuration | Platform | Name |
